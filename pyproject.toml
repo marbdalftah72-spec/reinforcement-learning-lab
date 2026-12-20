@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "reinforcement-learning-lab"
+version = "1.0.0"
+description = "A dependency-free reinforcement learning laboratory: environments, agents, bandits, training, evaluation, persistence and reporting."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Ammar — AI Engineer" }]
+keywords = ["reinforcement-learning", "q-learning", "sarsa", "bandits", "gridworld"]
+
+[project.scripts]
+rl-lab = "rl_lab.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
