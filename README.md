@@ -40,7 +40,7 @@ each in its own module, each covered by tests.
 No installation is required; add `src` to `PYTHONPATH`:
 
 ```bash
-cd project25-reinforcement-learning-lab
+cd reinforcement-learning-lab
 PYTHONPATH=src python3 -m rl_lab demo
 PYTHONPATH=src python3 -m rl_lab list-envs
 PYTHONPATH=src python3 -m rl_lab train --env cliff-walking --agent sarsa --episodes 800
@@ -182,4 +182,4 @@ MIT — see [LICENSE](LICENSE).
 
 ![Reinforcement Learning Lab repository card](https://github-readme-stats.vercel.app/api/pin/?username=marbdalftah72-spec&repo=reinforcement-learning-lab&theme=tokyonight&hide_border=true)
 
-[🌐 Portfolio](https://marbdalftah72-spec.github.io/portfolio/) · [💼 LinkedIn](https://www.linkedin.com/in/ammar-abdelfttah-4279b0325/) · [🐙 GitHub Profile](https://github.com/marbdalftah72-spec)
+[🌐 Portfolio](https://marbdalftah72-spec.github.io/portfolio/) · [💼 LinkedIn](https://www.linkedin.com/in/ammar-abdelfattah-ai/) · [🐙 GitHub Profile](https://github.com/marbdalftah72-spec)
